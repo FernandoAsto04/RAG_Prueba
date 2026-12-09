@@ -8,5 +8,3 @@ def conexion_pg():
                 CREATE TABLE IF NOT EXISTS Prueba ()
             ''')
             print("Conexión exitosa")
-
-conexion_pg()
