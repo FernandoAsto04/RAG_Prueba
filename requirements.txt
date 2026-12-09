@@ -1,0 +1,6 @@
+google-genai=3.7.0
+python-dotenv=1.2.4
+pypdf=7.3.0
+model2vec=0.12.1
+psycopg=3.3.10
+psycopg[binary]=3.3.10
