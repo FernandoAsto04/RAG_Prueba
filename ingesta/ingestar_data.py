@@ -1,7 +1,9 @@
 from pypdf import PdfReader
 from model2vec import StaticModel
 from sql.init_pgvector import conexion_pg, init_db
+from functools import lru_cache
 
+@lru_cache(maxsize=1)
 def cargar_modelo():
     model = StaticModel.from_pretrained("minishlab/blink-multilingual-64M")
     return model
@@ -79,5 +81,3 @@ def insertar(filas):
             )
 
     print(f"Se guardaron {len(filas)} fragmentos en la DB de PostgreSQL")
-
-ingestar()
