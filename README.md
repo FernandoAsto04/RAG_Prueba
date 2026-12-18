@@ -6,3 +6,9 @@ Activación Venv
 
 Instalación librerías
 pip install -r requirements.txt
+
+Ingesta de datos del PDF
+python main.py ingest
+
+Activar Chat de consultas
+python main.py chat
