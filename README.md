@@ -12,3 +12,12 @@ python main.py ingest
 
 Activar Chat de consultas <br>
 python main.py chat
+
+Construcción de la imagen y levantar PostgreSQL + PGVector <br>
+docker compose up -d --build db
+
+Ejecución de la ingesta del PDF dentro del contenedor <br>
+docker compose run --rm app python main.py ingest
+
+Iniciar el chat interactivo en la consola <br>
+docker compose run --rm app python main.py chat
