@@ -21,3 +21,11 @@ docker compose run --rm app python main.py ingest
 
 Iniciar el chat interactivo en la consola <br>
 docker compose run --rm app python main.py chat
+
+Campos del .env <br>
+GEMINI_API_KEY<br>
+DBNAME<br>
+USER<br>
+PASSWORD<br>
+DBHOST<br>
+DBPORT<br>
