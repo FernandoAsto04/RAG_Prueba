@@ -1,14 +1,14 @@
-Creación Venv
+Creación Venv <br>
 python -m venv .venv
 
-Activación Venv
+Activación Venv <br>
 .\.venv\Scripts\Activate.ps1
 
-Instalación librerías
+Instalación librerías <br>
 pip install -r requirements.txt
 
-Ingesta de datos del PDF
+Ingesta de datos del PDF <br>
 python main.py ingest
 
-Activar Chat de consultas
+Activar Chat de consultas <br>
 python main.py chat
