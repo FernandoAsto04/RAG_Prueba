@@ -8,7 +8,9 @@ def llamar_credenciales():
     credentials = (
         f"dbname={os.getenv('DBNAME')} "
         f"user={os.getenv('USER')} "
-        f"password={os.getenv('PASSWORD')}"
+        f"password={os.getenv('PASSWORD')} "
+        f"host={os.getenv('DBHOST')} "
+        f"port={os.getenv('DBPORT')}"
     )
     return credentials
 

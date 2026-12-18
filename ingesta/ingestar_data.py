@@ -12,8 +12,8 @@ def leer_trozear():
     reader = PdfReader("./data/Cuy-raza-peru.pdf")
 
     fragmentos = []
-    tamano_chunk=500
-    overlap=80
+    tamano_chunk=150
+    overlap=10
     
     for num_pagina, page in enumerate(reader.pages,start=1):
         texto = page.extract_text()
